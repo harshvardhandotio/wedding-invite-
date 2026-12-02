@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>स्वप्निल संग लव – शुभ विवाह</title>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Hind:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#5a1424;--bg2:#7a1530;--gold:#f0d58a;--cream:#fff8dc;--ink:#fff3d0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#3d0c18;--bg2:#5a1424;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#3d0c18;--bg2:#5a1424;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hind","Tiro Devanagari Hindi",sans-serif;text-align:center;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:"Tiro Devanagari Hindi",serif;font-weight:400;margin:0;color:var(--gold)}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:60px 20px;box-sizing:border-box;position:relative}
+section:nth-child(even){background:linear-gradient(var(--bg2),var(--bg))}
+.sm{font-size:14px;opacity:.9}
+.names{font-size:clamp(48px,14vw,96px);line-height:1.1}
+.amp{font-size:28px;color:var(--cream);margin:6px 0;font-family:"Tiro Devanagari Hindi",serif}
+.hero{background:radial-gradient(circle at 50% 30%,#8a1c38,var(--bg) 70%)}
+.btn{display:inline-block;margin-top:26px;padding:12px 28px;border:1.5px solid var(--gold);border-radius:40px;color:var(--gold);background:transparent;font:600 16px "Hind",sans-serif;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--gold);color:var(--bg)}
+.reveal{opacity:0;transform:translateY(30px);transition:1s}
+.reveal.in{opacity:1;transform:none}
+.fam{max-width:420px}.fam p{margin:4px 0;font-size:15px}
+.fam .nm{font-family:"Tiro Devanagari Hindi",serif;font-size:44px;color:var(--gold);margin:10px 0 2px}
+.timeline{width:min(460px,100%);margin-top:20px}
+.ev{border:1px solid rgba(240,213,138,.4);border-radius:12px;padding:14px;margin:12px 0;background:rgba(0,0,0,.18)}
+.ev b{display:block;color:var(--gold);font-family:"Tiro Devanagari Hindi",serif;font-size:21px;font-weight:400}
+.cd{display:flex;gap:12px;justify-content:center;margin:22px 0}
+.cd div{min-width:64px;padding:12px 6px;border:1px solid var(--gold);border-radius:10px}
+.cd span{display:block;font:400 32px "Tiro Devanagari Hindi",serif;color:var(--gold)}
+.cd small{font-size:12px}
+.names3{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;width:min(520px,100%);margin-top:18px;font-size:14px}
+.names3 b{display:block;color:var(--gold);font-family:"Tiro Devanagari Hindi",serif;font-weight:400;font-size:17px}
+.petal{position:fixed;top:-30px;width:12px;height:16px;background:radial-gradient(#ffb7c5,#e0607e);border-radius:80% 0 80% 0;opacity:.8;pointer-events:none;animation:fall linear infinite;z-index:30}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+/* video mode */
+#vid{position:fixed;inset:0;background:radial-gradient(circle at 50% 30%,#8a1c38,var(--bg) 70%);z-index:20;display:none;align-items:center;justify-content:center;flex-direction:column;padding:24px;box-sizing:border-box}
+#vid.on{display:flex}
+#scene{max-width:480px;width:100%;opacity:0;transition:opacity 1s,transform 1s;transform:scale(.94)}
+#scene.show{opacity:1;transform:scale(1)}
+#scene h1{font-size:clamp(44px,13vw,84px);line-height:1.15}
+#scene h2{font-size:clamp(28px,8vw,44px)}
+#scene p{font-size:clamp(16px,4.5vw,22px);margin:8px 0}
+#bar{position:absolute;left:0;top:0;height:4px;background:var(--gold);width:0}
+#x{position:absolute;right:14px;top:calc(14px + env(safe-area-inset-top,0px));z-index:2;padding:6px 14px;margin:0;font-size:14px}
+#mbar{position:fixed;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;gap:8px}
+#mbar .btn{margin:0;padding:8px 14px;font-size:14px;background:var(--bg);box-shadow:0 2px 10px rgba(0,0,0,.4)}
+</style>
+</head>
+<body>
+
+<section class="hero" id="top">
+  <div class="sm">।। श्री गणेशाय नमः ।।</div>
+  <div class="sm" style="margin:8px 0 28px">मंगलम् भगवान विष्णुः, मंगलम् गरुड़ ध्वजः</div>
+  <h1 class="names">स्वप्निल</h1>
+  <div class="amp">संग</div>
+  <h1 class="names">लव</h1>
+  <p style="margin-top:20px">के शुभ पाणिग्रहण संस्कार में आप सपरिवार सादर आमंत्रित हैं</p>
+  <div class="cd" id="cd"></div>
+  <div class="sm">18 जनवरी 2027 · सोमवार</div>
+  <button class="btn" id="play">▶ निमंत्रण वीडियो देखें</button>
+</section>
+
+<section>
+  <div class="fam reveal">
+    <p>परमपिता परमेश्वर की असीम अनुकम्पा से मेरी सुपुत्री</p>
+    <div class="nm">स्वप्निल</div>
+    <p>सुपौत्री- स्व० कमला देवी एवं स्व० मुरली मनोहर</p>
+    <p>सुपुत्री- श्रीमती सुषमा एवं श्री नीरज कुमार</p>
+    <h3 style="margin:18px 0">❦ संग ❦</h3>
+    <div class="nm">लव</div>
+    <p>सुपौत्र- स्व० संतोष देवी एवं स्व० दर्शन लाल</p>
+    <p>सुपुत्र- श्रीमती प्रिया एवं श्री पुरुषोतम कुमार</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="reveal" style="font-size:38px">卐 मांगलिक कार्यक्रम 卐</h2>
+  <div class="timeline reveal">
+    <div class="ev"><b>तेल पूजन, हल्दी, मेहंदी एवं माता चौकी</b>16 जनवरी 2027, दिन शनिवार</div>
+    <div class="ev"><b>मातृ पूजन</b>17 जनवरी 2027, दिन रविवार</div>
+    <div class="ev"><b>शुभ विवाह</b>18 जनवरी 2027, दिन सोमवार</div>
+    <div class="ev"><b>भीगी पलकें</b>19 जनवरी 2027, दिन मंगलवार</div>
+  </div>
+</section>
+
+<section>
+  <div class="reveal">
+    <div class="sm">:: विवाह स्थल ::</div>
+    <h2 style="font-size:36px;margin:8px 0">करौली रिसॉर्ट एंड बेंक्वेट हाल</h2>
+    <p>434, नियर-ए.सी.ई सेक्टर-1 एक्सटेंशन<br>बिसरख जलालपुर<br>नोएडा, उत्तर प्रदेश-201318</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Karauli+Resort+and+Banquet+Hall+Bisrakh+Jalalpur+Noida">📍 मैप में देखें</a>
+    <a class="btn" href="tel:9650373839">📞 9650373839</a>
+    <a class="btn" href="tel:9211712118">📞 9211712118</a>
+  </div>
+</section>
+
+<section>
+  <div class="reveal">
+    <h2 style="font-size:32px">आपके आगमन की प्रतीक्षा में</h2>
+    <div class="names3">
+      <div><b>दर्शनाभिलाषी</b>नीशू, शानू, तनु, हर्ष<br>अन्नया, वैष्णवी, भाव्या<br>अथर्व, शिवांश, अर्थ<br>स्तुति एवं समस्त परिवार</div>
+      <div><b>स्वागताकांक्षी</b>श्री अजीत कुमार<br>श्री अनूप कुमार<br>विनोद कुमार<br>प्रदीप कुमार</div>
+      <div><b>विनीत</b>नीरज कुमार<br>अनिल कुमार<br>अजय कुमार<br>अतुल कुमार</div>
+    </div>
+    <a class="btn" href="#top">↑ ऊपर जाएँ</a>
+  </div>
+</section>
+
+<div id="mbar"><button class="btn" id="mus">🎵 संगीत चलाएँ</button><button class="btn" id="pick">📁 अपना गाना</button><input type="file" id="file" accept="audio/*" hidden></div>
+<div id="vid"><div id="bar"></div><button class="btn" id="x">✕ बंद करें</button><div id="scene"></div></div>
+
+<script>
+(function(){
+  for(var i=0;i<14;i++){var p=document.createElement('div');p.className='petal';p.style.left=Math.random()*100+'vw';p.style.animationDuration=(8+Math.random()*8)+'s';p.style.animationDelay=(-Math.random()*12)+'s';document.body.appendChild(p);}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.2});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  var target=new Date('2027-01-18T00:00:00+05:30');
+  var cd=document.getElementById('cd');
+  function tick(){
+    var d=Math.max(0,target-new Date()),s=Math.floor(d/1000);
+    var v=[[Math.floor(s/86400),'दिन'],[Math.floor(s%86400/3600),'घंटे'],[Math.floor(s%3600/60),'मिनट'],[s%60,'सेकंड']];
+    cd.innerHTML=v.map(function(x){return '<div><span>'+x[0]+'</span><small>'+x[1]+'</small></div>'}).join('');
+  }
+  tick();setInterval(tick,1000);
+
+  var scenes=[
+    '<p>।। श्री गणेशाय नमः ।।</p><p>मंगलम् भगवान विष्णुः, मंगलम् गरुड़ ध्वजः</p>',
+    '<p>परमपिता परमेश्वर की असीम अनुकम्पा से</p><h1>स्वप्निल</h1><p>सुपौत्री- स्व० कमला देवी एवं स्व० मुरली मनोहर</p><p>सुपुत्री- श्रीमती सुषमा एवं श्री नीरज कुमार</p>',
+    '<h2>❦ संग ❦</h2>',
+    '<h1>लव</h1><p>सुपौत्र- स्व० संतोष देवी एवं स्व० दर्शन लाल</p><p>सुपुत्र- श्रीमती प्रिया एवं श्री पुरुषोतम कुमार</p>',
+    '<h2>शुभ पाणिग्रहण संस्कार</h2><p>आप सपरिवार पधार कर नव-युगल को अपने आशीर्वाद से अभिसिंचित करें</p>',
+    '<h2>卐 मांगलिक कार्यक्रम 卐</h2><p>16 जनवरी 2027 – तेल पूजन, हल्दी, मेहंदी एवं माता चौकी</p><p>17 जनवरी – मातृ पूजन</p><p>18 जनवरी – शुभ विवाह</p><p>19 जनवरी – भीगी पलकें</p>',
+    '<p>:: विवाह स्थल ::</p><h2>करौली रिसॉर्ट एंड बेंक्वेट हाल</h2><p>434, नियर-ए.सी.ई सेक्टर-1 एक्सटेंशन<br>बिसरख जलालपुर, नोएडा, उत्तर प्रदेश-201318</p><p>संपर्क नंबर- 9650373839, 9211712118</p>',
+    '<h2>दर्शनाभिलाषी</h2><p>नीशू, शानू, तनु, हर्ष · अन्नया, वैष्णवी, भाव्या · अथर्व, शिवांश, अर्थ · स्तुति एवं समस्त परिवार</p><h2 style="margin-top:18px">स्वागताकांक्षी</h2><p>श्री अजीत कुमार · श्री अनूप कुमार · विनोद कुमार · प्रदीप कुमार</p>',
+    '<h2>आपके आगमन की प्रतीक्षा में</h2><h2 style="margin-top:18px">विनीत</h2><p>नीरज कुमार · अनिल कुमार · अजय कुमार · अतुल कुमार</p>',
+    '<p>विवाह में केवल</p><h1>'+Math.max(0,Math.ceil((target-new Date())/86400000))+'</h1><p>दिन शेष</p><p>18 जनवरी 2027 · सोमवार</p>'
+  ];
+  var vid=document.getElementById('vid'),sc=document.getElementById('scene'),bar=document.getElementById('bar'),t=null,idx=0,D=4500;
+  function show(){
+    if(idx>=scenes.length){stop();return;}
+    sc.classList.remove('show');
+    setTimeout(function(){sc.innerHTML=scenes[idx];sc.classList.add('show');},500);
+    bar.style.transition='none';bar.style.width=(idx/scenes.length*100)+'%';
+    setTimeout(function(){bar.style.transition='width '+D+'ms linear';bar.style.width=((idx+1)/scenes.length*100)+'%';},50);
+    idx++;t=setTimeout(show,D);
+  }
+  function stop(){clearTimeout(t);vid.classList.remove('on');}
+  /* music: built-in soft shehnai-style tune (original) or the person's own song */
+  var ac,master,drones=[],mt=null,on=false,custom=null,step=0,mb=document.getElementById('mus');
+  var N=[261.63,293.66,329.63,392,440,523.25];
+  var P=[2,3,4,3,2,1,0,1,2,-1,3,4,5,4,3,2,1,2,0,-1,2,4,3,2,1,0,1,-1];
+  function note(f){
+    var o=ac.createOscillator(),g=ac.createGain(),l=ac.createBiquadFilter(),t=ac.currentTime;
+    o.type='sawtooth';o.frequency.value=f;l.type='lowpass';l.frequency.value=1700;
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.08);g.gain.exponentialRampToValueAtTime(.001,t+1.1);
+    o.connect(l);l.connect(g);g.connect(master);o.start(t);o.stop(t+1.2);
+  }
+  function startSynth(){
+    ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();
+    master=ac.createGain();master.gain.value=.5;master.connect(ac.destination);
+    drones=[130.81,196].map(function(f){var o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=f;g.gain.value=.12;o.connect(g);g.connect(master);o.start();return o;});
+    step=0;mt=setInterval(function(){var n=P[step++%P.length];if(n>=0)note(N[n]);},650);
+  }
+  function stopSynth(){clearInterval(mt);drones.forEach(function(o){try{o.stop()}catch(e){}});drones=[];if(master)master.disconnect();}
+  function music(v){
+    if(v===on)return;on=v;
+    if(custom){v?custom.play().catch(function(){}):custom.pause();}
+    else{v?startSynth():stopSynth();}
+    mb.textContent=on?'🔇 संगीत बंद करें':'🎵 संगीत चलाएँ';
+  }
+  mb.onclick=function(){music(!on);};
+  var fi=document.getElementById('file');
+  document.getElementById('pick').onclick=function(){fi.click();};
+  fi.onchange=function(){
+    var f=fi.files[0];if(!f)return;
+    var was=on;if(was)music(false);
+    if(custom){custom.pause();}
+    custom=new Audio(URL.createObjectURL(f));custom.loop=true;
+    music(true);
+  };
+  document.getElementById('play').onclick=function(){idx=0;vid.classList.add('on');show();music(true);};
+  document.getElementById('x').onclick=stop;
+})();
+</script>
+</body>
+</html>
